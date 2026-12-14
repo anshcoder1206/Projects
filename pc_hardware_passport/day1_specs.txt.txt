@@ -1,0 +1,31 @@
+Task Q.1:-
+
+1.CPU Name, core counts:-
+
+Get-CimInstance Win32_Processor |
+>> Select-Object Name, NumberOfCores, NumberOfLogicalProcessors, MaxClockSpeed
+
+Name                                     Number Of Cores Number Of Logical Processors Max Clock Speed
+----                                     --------------- ---------------------------- ---------------
+Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz             4                         8          1896
+
+
+2.Total RAM, each drive's model:-
+
+
+PS C:\Users\DELL> Get-CimInstance Win32_DiskDrive |
+>> Select-Object Model
+
+Model                Size(GB)
+-----                --------
+Micron MTFDHBA256TDV   238.47
+
+3.GPU name, and the motherboard maker and model:-
+
+ 1.Get-CimInstance Win32_VideoController | Select-Object Name
+ 2.Get-CimInstance Win32_BaseBoard | Select-Object Manufacturer, Product
+
+Name                       Manufacturer Product
+----                       ------------ ------
+Intel(R) UHD Graphics 620  Dell Inc.    0M14W7
+

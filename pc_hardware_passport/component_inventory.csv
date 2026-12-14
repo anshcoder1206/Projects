@@ -1,0 +1,10 @@
+
+
+component,make_model.key_sp,user_replaceable
+ 
+Motherboard,Dell Inc. 0M14W7,Dell OEM motherboard,No
+CPU,Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz,4 cores 8 threads,No
+RAM,8 GB RAM,8 GB Total,No
+Storage,Micron MTFDHBA256TDV,238 GB SSD,Yes
+GPU,Intel(R) UHD Graphics 620,Integrated Graphics,No
+Power source,LAPPY POWER LPDL06500,Output: 19.5V 3.34A,Yes
