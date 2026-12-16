@@ -1,0 +1,18 @@
+Day 2 :-
+Q1.
+
+1.Motherboard maker and model:
+
+Get-CimInstance Win32_BaseBoard
+
+Manufacturer : Dell Inc
+Product      : 0M14W7
+
+2.BIOS and UEFI Version:
+
+Dell Inc. 1.41.1,28-08-2025
+
+3. Form factor and chipset name:-
+
+chipset name = Intel ® QM87 Express Chipset (supports Intel ® vPro technology)
+form factor = 15.6-inch laptop, standard (non-touch) display, thin-and-light notebook chassis

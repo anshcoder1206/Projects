@@ -1,0 +1,5 @@
+Sr. No.,CPU Model,Socket,Cores,Threads,Base Clock,Fits Your Board
+,,,,,,
+1,Intel Core i5-8365U,Soldered,4,8,1.60 GHz,Yes
+2,Intel Core i5-13420H ,Soldered,8,12,P-core: 2.10 GHz / E-core: 1.50 GHz,No
+3,Intel Core i5-1235U ,Soldered,10,12,P-core: 1.30 GHz / E-core: 0.90 GHz,No

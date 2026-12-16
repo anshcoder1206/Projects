@@ -1,0 +1,17 @@
+DAY 3 - SLOT USAGE MAP
+
+Motherboard: Dell Inc. 0M14W7
+
+1. RAM SLOTS
+RAM Slot 1: Used
+RAM Slot 2: Free
+
+2. M.2 SLOTS
+M.2 Slots; Unknown
+
+3. SATA PORTS
+SATA Port: Unknown
+
+4. PCIe SLOTS
+PCIe Slot: Unknown
+

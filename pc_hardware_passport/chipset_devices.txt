@@ -1,0 +1,23 @@
+DAY 3 - CHIPSET DEVICES REPORT
+
+Motherboard: Dell Inc. 0M14W7
+
+1. USB Controller
+Device: Intel(R) USB 3.1 eXtensible Host Controller - 1.10 (Microsoft) 
+Bus served: USB
+
+2. Storage Controller
+Device: Intel(R) 300 Series Chipset Family SATA AHCI Controller
+Bus served: SATA
+
+3. LAN Controller
+Device:  Intel(R) Ethernet Connection (6) I219-LM
+Bus served: PCIe/Ethernet
+
+4. Audio Controller
+Device: Intel(R) Smart Sound Technology (Intel(R) SST) Audio Controller / Realtek(R) Audio
+Bus served: HD Audio
+
+5. SMBus Controller
+Device: Intel(R) SMBus - 9DA3
+Bus served: SMBus
