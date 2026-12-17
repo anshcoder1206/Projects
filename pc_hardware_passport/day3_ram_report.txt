@@ -1,0 +1,13 @@
+PC HARDWARE PASSPORT
+
+
+RAM Module 1
+Size: 8 GB
+DDR Generation: DDR4
+Rated Speed: 2667 MHz
+Slot Label: DIMM A
+
+SLOT SUMMARY
+Slots Used: 1
+Total Slots: 2
+Slots Used / Total: 1 / 2

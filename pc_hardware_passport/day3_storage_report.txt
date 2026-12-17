@@ -1,0 +1,6 @@
+Storage Report:
+FriendlyName : Micron MTFDHBA256TDV
+MediaType    : SSD
+BusType      : NVMe
+Size         : 256060514304
+HealthStatus : Healthy

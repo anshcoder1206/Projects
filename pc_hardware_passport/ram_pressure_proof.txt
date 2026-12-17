@@ -1,0 +1,25 @@
+RAM PRESSURE PROOF
+
+IDLE MEMORY READINGS
+\\v0idnsh\memory\available mbytes : 2814
+\\v0idnsh\memory\pages/sec : 6.48
+\\v0idnsh\memory\available mbytes : 2793
+\\v0idnsh\memory\pages/sec : 49.04
+\\v0idnsh\memory\available mbytes : 2779
+\\v0idnsh\memory\pages/sec : 21.89
+\\v0idnsh\memory\available mbytes : 2780
+\\v0idnsh\memory\pages/sec : 0
+\\v0idnsh\memory\available mbytes : 2811
+\\v0idnsh\memory\pages/sec : 5.96
+
+MEMORY READINGS UNDER BROWSER LOAD
+\\v0idnsh\memory\available mbytes : 1117
+\\v0idnsh\memory\pages/sec : 139.17
+\\v0idnsh\memory\available mbytes : 1119
+\\v0idnsh\memory\pages/sec : 66.64
+\\v0idnsh\memory\available mbytes : 1114
+\\v0idnsh\memory\pages/sec : 43.78
+\\v0idnsh\memory\available mbytes : 1145
+\\v0idnsh\memory\pages/sec : 99.64
+\\v0idnsh\memory\available mbytes : 1152
+\\v0idnsh\memory\pages/sec : 402.8
