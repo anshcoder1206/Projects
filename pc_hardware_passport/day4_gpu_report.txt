@@ -1,0 +1,13 @@
+GPU INFORMATION
+
+GPU 1:
+GPU Name: Intel UHD Graphics 620
+GPU Type: Integrated
+Video Memory: 128 MB
+Driver Version: 31.0.101.2135
+Driver Date:06-03-2025
+
+DISPLAY INFORMATION
+
+Screen Resolution:-1920x1020
+Refresh Rate:-59

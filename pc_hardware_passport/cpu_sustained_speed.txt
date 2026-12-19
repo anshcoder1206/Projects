@@ -1,0 +1,11 @@
+CPU: Intel Core i5-8365U
+Cores: 4
+Threads: 8
+Test Duration: 5 Minutes
+
+Minute 1: 126.27%
+Minute 2: 126.34%
+Minute 3: 126.38%
+Minute 4: 141.61%
+Minute 5: 142.82%
+CPU stress test stopped.
